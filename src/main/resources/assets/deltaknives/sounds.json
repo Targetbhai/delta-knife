@@ -1,0 +1,367 @@
+{
+ "melee/annihil/annihil_draw": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_draw"
+  ]
+ },
+ "melee/annihil/annihil_draw_1": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_draw_1"
+  ]
+ },
+ "melee/annihil/annihil_inspect_1": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_inspect_1"
+  ]
+ },
+ "melee/annihil/annihil_inspect_2": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_inspect_2"
+  ]
+ },
+ "melee/annihil/annihil_melee_1": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_melee_1"
+  ]
+ },
+ "melee/annihil/annihil_melee_2": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_melee_2"
+  ]
+ },
+ "melee/annihil/annihil_melee_3": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_melee_3"
+  ]
+ },
+ "melee/annihil/annihil_rotate_1": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_rotate_1"
+  ]
+ },
+ "melee/annihil/annihil_rotate_2": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_rotate_2"
+  ]
+ },
+ "melee/annihil/annihil_rotate_3": {
+  "sounds": [
+   "deltaknives:melee/annihil/annihil_rotate_3"
+  ]
+ },
+ "melee/cobra_vanguard/cobra_vanguard_draw": {
+  "sounds": [
+   "deltaknives:melee/cobra_vanguard/cobra_vanguard_draw"
+  ]
+ },
+ "melee/cobra_vanguard/cobra_vanguard_draw_1": {
+  "sounds": [
+   "deltaknives:melee/cobra_vanguard/cobra_vanguard_draw_1"
+  ]
+ },
+ "melee/cobra_vanguard/cobra_vanguard_inspect": {
+  "sounds": [
+   "deltaknives:melee/cobra_vanguard/cobra_vanguard_inspect"
+  ]
+ },
+ "melee/cobra_vanguard/cobra_vanguard_inspect_1": {
+  "sounds": [
+   "deltaknives:melee/cobra_vanguard/cobra_vanguard_inspect_1"
+  ]
+ },
+ "melee/cobra_vanguard/cobra_vanguard_melee_1": {
+  "sounds": [
+   "deltaknives:melee/cobra_vanguard/cobra_vanguard_melee_1"
+  ]
+ },
+ "melee/cobra_vanguard/cobra_vanguard_melee_2": {
+  "sounds": [
+   "deltaknives:melee/cobra_vanguard/cobra_vanguard_melee_2"
+  ]
+ },
+ "melee/cobra_vanguard/cobra_vanguard_melee_3": {
+  "sounds": [
+   "deltaknives:melee/cobra_vanguard/cobra_vanguard_melee_3"
+  ]
+ },
+ "melee/executor/executor_draw": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_draw"
+  ]
+ },
+ "melee/executor/executor_draw_1": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_draw_1"
+  ]
+ },
+ "melee/executor/executor_inspect": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_inspect"
+  ]
+ },
+ "melee/executor/executor_inspect_1": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_inspect_1"
+  ]
+ },
+ "melee/executor/executor_rotate_a": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_rotate_a"
+  ]
+ },
+ "melee/executor/executor_rotate_b": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_rotate_b"
+  ]
+ },
+ "melee/executor/executor_rotate_c": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_rotate_c"
+  ]
+ },
+ "melee/executor/executor_swing_a": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_swing_a"
+  ]
+ },
+ "melee/executor/executor_swing_b": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_swing_b"
+  ]
+ },
+ "melee/executor/executor_swing_c": {
+  "sounds": [
+   "deltaknives:melee/executor/executor_swing_c"
+  ]
+ },
+ "melee/mercy/draw": {
+  "sounds": [
+   "deltaknives:melee/mercy/draw"
+  ]
+ },
+ "melee/mercy/draw_1": {
+  "sounds": [
+   "deltaknives:melee/mercy/draw_1"
+  ]
+ },
+ "melee/mercy/inspect": {
+  "sounds": [
+   "deltaknives:melee/mercy/inspect"
+  ]
+ },
+ "melee/mercy/melee_1": {
+  "sounds": [
+   "deltaknives:melee/mercy/melee_1"
+  ]
+ },
+ "melee/mercy/melee_2": {
+  "sounds": [
+   "deltaknives:melee/mercy/melee_2"
+  ]
+ },
+ "melee/mercy/melee_3": {
+  "sounds": [
+   "deltaknives:melee/mercy/melee_3"
+  ]
+ },
+ "melee/polaris/draw": {
+  "sounds": [
+   "deltaknives:melee/polaris/draw"
+  ]
+ },
+ "melee/polaris/draw_1": {
+  "sounds": [
+   "deltaknives:melee/polaris/draw_1"
+  ]
+ },
+ "melee/polaris/inspect": {
+  "sounds": [
+   "deltaknives:melee/polaris/inspect"
+  ]
+ },
+ "melee/polaris/melee_1": {
+  "sounds": [
+   "deltaknives:melee/polaris/melee_1"
+  ]
+ },
+ "melee/polaris/melee_2": {
+  "sounds": [
+   "deltaknives:melee/polaris/melee_2"
+  ]
+ },
+ "melee/polaris/polaris_rotate_1": {
+  "sounds": [
+   "deltaknives:melee/polaris/polaris_rotate_1"
+  ]
+ },
+ "melee/polaris/polaris_rotate_2": {
+  "sounds": [
+   "deltaknives:melee/polaris/polaris_rotate_2"
+  ]
+ },
+ "melee/polaris/polaris_rotate_3": {
+  "sounds": [
+   "deltaknives:melee/polaris/polaris_rotate_3"
+  ]
+ },
+ "melee/quenching/quenching_inpsect_a": {
+  "sounds": [
+   "deltaknives:melee/quenching/quenching_inpsect_a"
+  ]
+ },
+ "melee/quenching/quenching_raise_a": {
+  "sounds": [
+   "deltaknives:melee/quenching/quenching_raise_a"
+  ]
+ },
+ "melee/quenching/quenching_rotate_a": {
+  "sounds": [
+   "deltaknives:melee/quenching/quenching_rotate_a"
+  ]
+ },
+ "melee/quenching/quenching_rotate_b": {
+  "sounds": [
+   "deltaknives:melee/quenching/quenching_rotate_b"
+  ]
+ },
+ "melee/quenching/quenching_rotate_c": {
+  "sounds": [
+   "deltaknives:melee/quenching/quenching_rotate_c"
+  ]
+ },
+ "melee/quenching/quenching_swing_a": {
+  "sounds": [
+   "deltaknives:melee/quenching/quenching_swing_a"
+  ]
+ },
+ "melee/quenching/quenching_swing_b": {
+  "sounds": [
+   "deltaknives:melee/quenching/quenching_swing_b"
+  ]
+ },
+ "melee/quenching/quenching_swing_c": {
+  "sounds": [
+   "deltaknives:melee/quenching/quenching_swing_c"
+  ]
+ },
+ "melee/shadowkiller/shadowkiller_deploy": {
+  "sounds": [
+   "deltaknives:melee/shadowkiller/shadowkiller_deploy"
+  ]
+ },
+ "melee/shadowkiller/shadowkiller_deploy_1": {
+  "sounds": [
+   "deltaknives:melee/shadowkiller/shadowkiller_deploy_1"
+  ]
+ },
+ "melee/shadowkiller/shadowkiller_inspect": {
+  "sounds": [
+   "deltaknives:melee/shadowkiller/shadowkiller_inspect"
+  ]
+ },
+ "melee/shadowkiller/shadowkiller_miss1": {
+  "sounds": [
+   "deltaknives:melee/shadowkiller/shadowkiller_miss1"
+  ]
+ },
+ "melee/shadowkiller/shadowkiller_miss2": {
+  "sounds": [
+   "deltaknives:melee/shadowkiller/shadowkiller_miss2"
+  ]
+ },
+ "melee/silencefd/draw": {
+  "sounds": [
+   "deltaknives:melee/silencefd/draw"
+  ]
+ },
+ "melee/silencefd/inspect": {
+  "sounds": [
+   "deltaknives:melee/silencefd/inspect"
+  ]
+ },
+ "melee/silencefd/melee_1": {
+  "sounds": [
+   "deltaknives:melee/silencefd/melee_1"
+  ]
+ },
+ "melee/silencefd/melee_2": {
+  "sounds": [
+   "deltaknives:melee/silencefd/melee_2"
+  ]
+ },
+ "melee/thieve_sea/draw": {
+  "sounds": [
+   "deltaknives:melee/thieve_sea/draw"
+  ]
+ },
+ "melee/thieve_sea/draw_1": {
+  "sounds": [
+   "deltaknives:melee/thieve_sea/draw_1"
+  ]
+ },
+ "melee/thieve_sea/inspect": {
+  "sounds": [
+   "deltaknives:melee/thieve_sea/inspect"
+  ]
+ },
+ "melee/thieve_sea/melee_1": {
+  "sounds": [
+   "deltaknives:melee/thieve_sea/melee_1"
+  ]
+ },
+ "melee/thieve_sea/melee_2": {
+  "sounds": [
+   "deltaknives:melee/thieve_sea/melee_2"
+  ]
+ },
+ "melee/thieve_sea/melee_3": {
+  "sounds": [
+   "deltaknives:melee/thieve_sea/melee_3"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_draw": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_draw"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_draw_1": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_draw_1"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_inspect": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_inspect"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_melee_1": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_melee_1"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_melee_2": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_melee_2"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_melee_3": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_melee_3"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_melee_r_1": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_melee_r_1"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_melee_r_2": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_melee_r_2"
+  ]
+ },
+ "melee/treasure_kn/treasure_kn_melee_r_3": {
+  "sounds": [
+   "deltaknives:melee/treasure_kn/treasure_kn_melee_r_3"
+  ]
+ }
+}
