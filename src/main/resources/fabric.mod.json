@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "deltaknives",
+  "version": "${version}",
+  "name": "Delta Knives",
+  "description": "Client-side visual knives (Delta Force melee pack models and animations) that work on any server.",
+  "authors": ["Personal port. Models, animations and sounds by LesRaisins Studio"],
+  "license": "All Rights Reserved (assets by LesRaisins Studio) - personal use only",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.deltaknives.DeltaKnivesClient"]
+  },
+  "mixins": ["deltaknives.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
